@@ -1,0 +1,115 @@
+*{
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+body{
+  background-color: rgb(43, 126, 198);
+}
+
+.fullsection{
+  margin: 70px 0px 0px 0px;
+  justify-self: center;
+  /* max-width: 500px; */
+}
+
+
+.title{
+  background-color: black;
+  text-align: center;
+  border-radius: 7px 7px 0px 0px;
+  padding: 15px 0px 15px 0px;
+}
+
+h2{
+  color: aliceblue;
+  font-weight: 500;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  background-color: black;
+  display: inline-block;
+  
+}
+
+.form{
+  background-color: rgb(240, 240, 240);
+  border-radius: 0px 0px 5px 5px;
+  padding: 0px 70px 50px 40px;
+}
+
+.container{
+
+}
+
+.box{
+  padding: 20px 0px 0px 0px;
+  font-size: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(50, 48, 48);
+  font-weight: 600;
+  
+}
+
+.textbox{
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(209, 206, 206);
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0px 0px 0px 0px;
+  margin: 0px 0px 0px 0px;
+  text-align: center;
+
+}
+
+.info{
+  /* border: 2px solid black; */
+  margin-right: 50px;
+  
+  
+}
+
+.container2{
+  padding: 28px 0px 0px 0px;
+}
+
+.radio{
+  font-size: 12px;
+  color: rgb(50, 48, 48);
+}
+
+.question{
+  padding-bottom: 8px;
+  font-size: 9px;
+  color: rgb(50, 48, 48);
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+
+.registerbutton{
+   margin: 15px 0px 0px 0px;
+   background-color: rgb(228, 35, 35);
+   padding: 10px 25px;
+   border-radius: 5px;
+   color: aliceblue;
+   border: none;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+}
+
+.radiobox2{
+  margin-left: 15px;
+}
+
+.phonebox1{
+  width: 50px;
+  margin-right: 15px;
+}
+
+.namebox1{
+  
+  margin-right: 15px;
+}
